@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Toolbox",
+  "version": "1.2.0",
+  "description": "One compact toolbar for skill patch updates, owned Space image cleanup, and archived chat cleanup.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "ChatGPT Toolbox",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "open-skills": {
+      "description": "Open Skill Patch Updater"
+    },
+    "open-images": {
+      "description": "Open Space image cleanup"
+    },
+    "open-archives": {
+      "suggested_key": {
+        "default": "Alt+Shift+A"
+      },
+      "description": "Open archived chat cleanup"
+    }
+  }
+}
